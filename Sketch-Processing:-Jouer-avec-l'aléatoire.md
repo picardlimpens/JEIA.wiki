@@ -1,4 +1,5 @@
-`float posx=0; float vx=0;
+`
+float posx=0; float vx=0;
 float posy=0; float vy=0;
 int compteur=0;
 void setup() {
